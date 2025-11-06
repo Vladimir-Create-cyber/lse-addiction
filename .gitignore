@@ -22,3 +22,30 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# PHP / Composer
+/vendor/
+composer.lock
+
+# Node / Vite
+/node_modules/
+.vite/
+public/build/
+npm-debug.log*
+
+# Env & cache
+.env.*
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+!/storage/.gitkeep
+!/storage/logs/.gitkeep
+!/storage/framework/.gitkeep
+
+# IDE
+.idea/
+
+# Docker (если есть)
+/docker/data/
+
