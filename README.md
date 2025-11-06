@@ -59,3 +59,16 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+# LSE Addiction
+
+Проект на **Laravel** с использованием **Vite**, построенный для обучения и развития навыков веб-разработки.  
+Содержит аутентификацию, структуру контроллеров, Blade-шаблоны, компонентный UI и базовую архитектуру веб-приложения.
+
+---
+
+## 🚀 Запуск проекта
+
+### 1. Клонировать репозиторий
+```bash
+git clone git@github.com:Vladimir-Create-cyber/lse-addiction.git
+cd lse-addiction
